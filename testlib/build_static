@@ -1,3 +1,4 @@
 #!/bin/bash
 g++ -O3 -g test.cpp -I../ ../libgeom_view.a -lGL -lGLEW -lglfw -o test_static
+g++ -O3 -g test_3D_seg_crossing.cpp -I../ ../libgeom_view.a -lGL -lGLEW -lglfw -o test_3d_cross_static
 g++ -O3 -g test_files.cpp -I../ ../libgeom_view.a -lGL -lGLEW -lglfw -o test_files_static
